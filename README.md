@@ -1,3 +1,5 @@
+**Português (Brasil)** · [English](README.en.md)
+
 # Carta em código
 
 Uma carta romântica interativa em um único `index.html`: envelope de papel sobre fundo noir, coração feito de caracteres de código que explode ao toque, carta digitada em tempo real e, no fim, tudo se dissolve em milhares de partículas que se reagrupam numa rosa desabrochando — com elogios passando em rodízio.
@@ -40,3 +42,7 @@ python3 -m http.server 8000
 ## Licença
 
 Código sob licença MIT (ver `LICENSE`). As fontes embutidas são OFL. Nenhum arquivo de música é distribuído aqui.
+
+
+---
+Experiência de portfólio · **Voiden**. Vitrine genérica, sem a versão pessoal da carta.
